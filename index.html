@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rezervacija termina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Rezervacija termina</h1>
+<p>Registracija i prijava korisnika</p>
+<div class="card">
+<h2>Registracija</h2>
+<input type="email" id="registerEmail" placeholder="Unesi email">
+<input type="password" id="registerPassword" placeholder="Unesi lozinku">
+<button onclick="registerUser()">Registruj se</button>
+</div>
+<div class="card">
+<h2>Prijava</h2>
+<input type="email" id="loginEmail" placeholder="Unesi email">
+<input type="password" id="loginPassword" placeholder="Unesi lozinku">
+<button onclick="loginUser()">Prijavi se</button>
+</div>
+<div class="card">
+<button onclick="goDashboard()">Korisnički panel</button>
+<button onclick="goAdmin()">Admin panel</button>
+<button onclick="logoutUser()">Odjava</button>
+</div>
+<p id="message"></p>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

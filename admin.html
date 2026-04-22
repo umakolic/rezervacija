@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadTerminiForAdmin()">
+<div class="container">
+<h1>Admin panel</h1>
+<div class="card">
+<h2>Dodaj novi termin</h2>
+<input type="text" id="naziv" placeholder="Naziv termina">
+<input type="date" id="datum">
+<input type="time" id="vrijeme">
+<button onclick="addTermin()">Dodaj termin</button>
+</div>
+<div class="card">
+<h2>Svi termini</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Naziv</th>
+<th>Datum</th>
+<th>Vrijeme</th>
+<th>Akcija</th>
+</tr>
+</thead>
+<tbody id="adminTerminiTable"></tbody>
+</table>
+</div>
+<div class="card">
+<button onclick="window.location.href='index.html'">Nazad</button>
+<button onclick="logoutUser()">Odjava</button>
+</div>
+<p id="message"></p>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+ 

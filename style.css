@@ -1,0 +1,55 @@
+body {
+ font-family: Arial, sans-serif;
+ background: #f4f6f9;
+ margin: 0;
+ padding: 0;
+}
+.container {
+ width: 90%;
+ max-width: 1000px;
+ margin: 30px auto;
+}
+h1, h2 {
+ color: #1f4e79;
+}
+.card {
+ background: white;
+ padding: 20px;
+ margin-bottom: 20px;
+ border-radius: 10px;
+ box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+input {
+ width: 100%;
+ padding: 10px;
+ margin: 8px 0;
+ box-sizing: border-box;
+}
+button {
+ background: #1f4e79;
+ color: white;
+ border: none;
+ padding: 10px 16px;
+ margin: 5px 5px 5px 0;
+ cursor: pointer;
+ border-radius: 6px;
+}
+button:hover {
+ background: #163a5c;
+}
+table {
+ width: 100%;
+ border-collapse: collapse;
+ margin-top: 10px;
+}
+table, th, td {
+ border: 1px solid #ccc;
+}
+th, td {
+ padding: 10px;
+ text-align: center;
+}
+#message {
+ font-weight: bold;
+ margin-top: 10px;
+}
